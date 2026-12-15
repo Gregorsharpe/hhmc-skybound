@@ -3,11 +3,9 @@ filename = "aerocopycats-1.1.1.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "3a93862421d0a8cdae1e3a3d7f0d4bd01e049007"
-mode = "metadata:curseforge"
+url = "https://raw.githubusercontent.com/Gregorsharpe/havens-hearth-atm10/refs/heads/main/annoying-mods/aerocopycats-1.1.1.jar"
 
-[update]
-[update.curseforge]
-file-id = 7977632
-project-id = 1520961
+# A number of tools can generate the hash for you, including 7-zip and sha256sum
+# packwiz supports a number of hashes, including sha256, sha512, sha1 and md5
+hash-format = "sha256"
+hash = "3199c2afddb6eea98f041ea9a36aed71542213aedf0fdd0da21f6be4a1e72ae8"

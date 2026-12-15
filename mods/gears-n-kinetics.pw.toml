@@ -3,11 +3,10 @@ filename = "GnKinetics-1.21.1-1.0m.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "15cc60c8864ac8b5329723a55a97a548980611de"
-mode = "metadata:curseforge"
+url = "https://raw.githubusercontent.com/Gregorsharpe/havens-hearth-atm10/refs/heads/main/annoying-mods/GnKinetics-1.21.1-1.0m.jar"
 
-[update]
-[update.curseforge]
-file-id = 7449378
-project-id = 1166576
+# A number of tools can generate the hash for you, including 7-zip and sha256sum
+# packwiz supports a number of hashes, including sha256, sha512, sha1 and md5
+hash-format = "sha256"
+hash = "9f5e699b59282464aad038b88f89634b080fbee23a1e5dab5b7d954b4f10893b"
+

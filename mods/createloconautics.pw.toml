@@ -3,11 +3,10 @@ filename = "loconautics-0.1.4BETA.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "d79a687e210fa889a62d5b282ad4e48604d9732d"
-mode = "metadata:curseforge"
+url = "https://raw.githubusercontent.com/Gregorsharpe/havens-hearth-atm10/refs/heads/main/annoying-mods/loconautics-0.1.4BETA.jar"
 
-[update]
-[update.curseforge]
-file-id = 9821427
-project-id = 1793084
+# A number of tools can generate the hash for you, including 7-zip and sha256sum
+# packwiz supports a number of hashes, including sha256, sha512, sha1 and md5
+hash-format = "sha256"
+hash = "f0e9733e1fa5c95c2386ae9feadab75fc1765caf96d126f8db32f0a2c44f8e9e"
+

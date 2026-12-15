@@ -3,11 +3,10 @@ filename = "Design-n-Decor-1.21.1-2.2b.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "ff5f0411a3d82e15d69b65617128f6d54e818e1b"
-mode = "metadata:curseforge"
+url = "https://raw.githubusercontent.com/Gregorsharpe/havens-hearth-atm10/refs/heads/main/annoying-mods/Design-n-Decor-1.21.1-2.2b.jar"
 
-[update]
-[update.curseforge]
-file-id = 8156977
-project-id = 923238
+# A number of tools can generate the hash for you, including 7-zip and sha256sum
+# packwiz supports a number of hashes, including sha256, sha512, sha1 and md5
+hash-format = "sha256"
+hash = "af0264e8ba44b77744d9a6173b79fcc39758c5b975fbb377d4000e85bfcd2c8f"
+

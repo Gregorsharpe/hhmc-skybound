@@ -3,11 +3,10 @@ filename = "entityculling-neoforge-1.12.2-mc1.21.1.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "c99da414f58cf75b97a9e6f0f688a12e3b6ae01b"
-mode = "metadata:curseforge"
+url = "https://raw.githubusercontent.com/Gregorsharpe/havens-hearth-atm10/refs/heads/main/annoying-mods/entityculling-neoforge-1.12.2-mc1.21.1.jar"
 
-[update]
-[update.curseforge]
-file-id = 9752280
-project-id = 448233
+# A number of tools can generate the hash for you, including 7-zip and sha256sum
+# packwiz supports a number of hashes, including sha256, sha512, sha1 and md5
+hash-format = "sha256"
+hash = "9b4cf7678e8d3e5ee6a2110ca56d5be247c89bce28269804723f2c16c4c2f914"
+

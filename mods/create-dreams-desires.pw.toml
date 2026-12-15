@@ -3,11 +3,10 @@ filename = "DnDesires-1.21.1-2.3a-BETA.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "72635119b4bcc49b050c50d6cbb1abb02bb3982a"
-mode = "metadata:curseforge"
+url = "https://raw.githubusercontent.com/Gregorsharpe/havens-hearth-atm10/refs/heads/main/annoying-mods/DnDesires-1.21.1-2.3a-BETA.jar"
 
-[update]
-[update.curseforge]
-file-id = 8037481
-project-id = 864781
+# A number of tools can generate the hash for you, including 7-zip and sha256sum
+# packwiz supports a number of hashes, including sha256, sha512, sha1 and md5
+hash-format = "sha256"
+hash = "d3f7f2384e8327c81671f2d48df15a0bba98ef04b727a430079cfc9145a7a379"
+
