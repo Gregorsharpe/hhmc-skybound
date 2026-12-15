@@ -1,0 +1,13 @@
+name = "Integrated Villages"
+filename = "integrated_villages-1.4.0-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0914c0c8e3ed79b9c79cc17cc14c43d93d9e75e3"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9804662
+project-id = 661376

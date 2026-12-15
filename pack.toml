@@ -1,0 +1,13 @@
+name = "HHMC Skybound"
+author = "Waveformal"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "6dad2bb5110c5ca3710376c8389befd5478a1464f1775182e6cbc48d8cee0176"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.267"

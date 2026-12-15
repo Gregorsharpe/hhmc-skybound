@@ -1,0 +1,13 @@
+name = "Create: Tradeworks"
+filename = "tradeworks-1.0.8.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e63843fe316dcdbaf2426cfbd490b7faf67c567e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9922516
+project-id = 1477581

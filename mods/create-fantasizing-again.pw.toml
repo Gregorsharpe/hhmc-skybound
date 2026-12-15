@@ -1,0 +1,13 @@
+name = "Create: Fantasizing Again"
+filename = "create_fantasizing-1.21.1-1.2.1-hotfix.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "227925a0e7306da95bc20a44d5c1d30d29719b0d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9959939
+project-id = 1279337
