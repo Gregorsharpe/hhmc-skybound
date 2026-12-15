@@ -3,11 +3,10 @@ filename = "skinlayers3d-neoforge-1.11.4-mc1.21.1.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "d4864fac231ff3d360e08a82f06553c3f76de8a6"
-mode = "metadata:curseforge"
+url = "https://raw.githubusercontent.com/Gregorsharpe/havens-hearth-atm10/refs/heads/main/annoying-mods/skinlayers3d-neoforge-1.11.4-mc1.21.1.jar"
 
-[update]
-[update.curseforge]
-file-id = 9243656
-project-id = 521480
+# A number of tools can generate the hash for you, including 7-zip and sha256sum
+# packwiz supports a number of hashes, including sha256, sha512, sha1 and md5
+hash-format = "sha256"
+hash = "0b6594418245efbe4ae2cf7fde133878d56a4c41eff06e231ba7e1a233e0b615"
+

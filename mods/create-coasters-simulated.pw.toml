@@ -3,11 +3,10 @@ filename = "simulatedcoasters-0.1.6.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "6e92311ebe385c8be822e8a9946fb70b9bffef1a"
-mode = "metadata:curseforge"
+url = "https://raw.githubusercontent.com/Gregorsharpe/havens-hearth-atm10/refs/heads/main/annoying-mods/simulatedcoasters-0.1.6.jar"
 
-[update]
-[update.curseforge]
-file-id = 9654233
-project-id = 1601871
+# A number of tools can generate the hash for you, including 7-zip and sha256sum
+# packwiz supports a number of hashes, including sha256, sha512, sha1 and md5
+hash-format = "sha256"
+hash = "197c667ec57ff6d231b7fd81b270d96f4ba8109b02e706a6830d580e9d609cc5"
+
