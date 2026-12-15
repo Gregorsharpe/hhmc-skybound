@@ -3,7 +3,7 @@ filename = "create_train_parts-0.6.1-1.21.1-6.0.10-281.jar"
 side = "both"
 
 [download]
-url = "https://raw.githubusercontent.com/Gregorsharpe/havens-hearth-atm10/refs/heads/main/annoying-mods/create_train_parts-0.6.1-1.21.1-6.0.10-281.jar"
+url = "https://raw.githubusercontent.com/Gregorsharpe/hhmc-skybound/refs/heads/main/annoying-mods/create_train_parts-0.6.1-1.21.1-6.0.10-281.jar"
 
 # A number of tools can generate the hash for you, including 7-zip and sha256sum
 # packwiz supports a number of hashes, including sha256, sha512, sha1 and md5

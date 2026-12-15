@@ -3,7 +3,7 @@ filename = "i_architecture-0.1.1b.jar"
 side = "both"
 
 [download]
-url = "https://raw.githubusercontent.com/Gregorsharpe/havens-hearth-atm10/refs/heads/main/annoying-mods/i_architecture-0.1.1b.jar"
+url = "https://raw.githubusercontent.com/Gregorsharpe/hhmc-skybound/refs/heads/main/annoying-mods/i_architecture-0.1.1b.jar"
 
 # A number of tools can generate the hash for you, including 7-zip and sha256sum
 # packwiz supports a number of hashes, including sha256, sha512, sha1 and md5
