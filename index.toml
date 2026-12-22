@@ -4258,10 +4258,6 @@ file = "shaderpacks/ComplementaryReimagined_r5.10.1_EuphoriaPatches_1.11.3/shade
 hash = "e82e812c54a48e0a13fafc3a481450e497c4ff0aaa26cebe7fa951d7abcef997"
 
 [[files]]
-file = "shaderpacks/ComplementaryReimagined_r5.10.1_EuphoriaPatches_1.11.3/shaders/lang/ja_JP.lang"
-hash = "c0895f537b1f8317847ede55584de6ddd724e1eb28f0746d36ac784e85194947"
-
-[[files]]
 file = "shaderpacks/ComplementaryReimagined_r5.10.1_EuphoriaPatches_1.11.3/shaders/lang/ko_KR.lang"
 hash = "4f3338b0d11f2cae66e1216a9c28787a1392d0189bb0dce1f296e5f682dbef91"
 
@@ -4278,24 +4274,8 @@ file = "shaderpacks/ComplementaryReimagined_r5.10.1_EuphoriaPatches_1.11.3/shade
 hash = "ec5398f9dda8e80cb2068ba8c5eea3c251f9407f9b430261d60786d049394ac5"
 
 [[files]]
-file = "shaderpacks/ComplementaryReimagined_r5.10.1_EuphoriaPatches_1.11.3/shaders/lang/ru_RU.lang"
-hash = "b5033be1558d50f543ce10d7cea743bf69bb6880fd8b3adfb56040965c68062d"
-
-[[files]]
 file = "shaderpacks/ComplementaryReimagined_r5.10.1_EuphoriaPatches_1.11.3/shaders/lang/tr_TR.lang"
 hash = "5749a2f2ac727c658f0a88aaea4d541585f31163f0184a47da39984e4b33f421"
-
-[[files]]
-file = "shaderpacks/ComplementaryReimagined_r5.10.1_EuphoriaPatches_1.11.3/shaders/lang/uk_UA.lang"
-hash = "6b510cf88950c7a730bf022e3396f95719b8f680421f767dce02330ee5d5560d"
-
-[[files]]
-file = "shaderpacks/ComplementaryReimagined_r5.10.1_EuphoriaPatches_1.11.3/shaders/lang/zh_CN.lang"
-hash = "71792d5f16a894e94a54207dfb3ac3e6d8c5ee61a1178789e7763c3478105134"
-
-[[files]]
-file = "shaderpacks/ComplementaryReimagined_r5.10.1_EuphoriaPatches_1.11.3/shaders/lang/zh_HK.lang"
-hash = "65542da4a25426adc475d1f9b5997218176dbea1b474cf0a3b0dae346fd4b25c"
 
 [[files]]
 file = "shaderpacks/ComplementaryReimagined_r5.10.1_EuphoriaPatches_1.11.3/shaders/lib/antialiasing/fxaa.glsl"
@@ -8294,10 +8274,6 @@ file = "shaderpacks/ComplementaryUnbound_r5.10.1_EuphoriaPatches_1.11.3/shaders/
 hash = "e82e812c54a48e0a13fafc3a481450e497c4ff0aaa26cebe7fa951d7abcef997"
 
 [[files]]
-file = "shaderpacks/ComplementaryUnbound_r5.10.1_EuphoriaPatches_1.11.3/shaders/lang/ja_JP.lang"
-hash = "c0895f537b1f8317847ede55584de6ddd724e1eb28f0746d36ac784e85194947"
-
-[[files]]
 file = "shaderpacks/ComplementaryUnbound_r5.10.1_EuphoriaPatches_1.11.3/shaders/lang/ko_KR.lang"
 hash = "4f3338b0d11f2cae66e1216a9c28787a1392d0189bb0dce1f296e5f682dbef91"
 
@@ -8314,24 +8290,8 @@ file = "shaderpacks/ComplementaryUnbound_r5.10.1_EuphoriaPatches_1.11.3/shaders/
 hash = "ec5398f9dda8e80cb2068ba8c5eea3c251f9407f9b430261d60786d049394ac5"
 
 [[files]]
-file = "shaderpacks/ComplementaryUnbound_r5.10.1_EuphoriaPatches_1.11.3/shaders/lang/ru_RU.lang"
-hash = "b5033be1558d50f543ce10d7cea743bf69bb6880fd8b3adfb56040965c68062d"
-
-[[files]]
 file = "shaderpacks/ComplementaryUnbound_r5.10.1_EuphoriaPatches_1.11.3/shaders/lang/tr_TR.lang"
 hash = "5749a2f2ac727c658f0a88aaea4d541585f31163f0184a47da39984e4b33f421"
-
-[[files]]
-file = "shaderpacks/ComplementaryUnbound_r5.10.1_EuphoriaPatches_1.11.3/shaders/lang/uk_UA.lang"
-hash = "6b510cf88950c7a730bf022e3396f95719b8f680421f767dce02330ee5d5560d"
-
-[[files]]
-file = "shaderpacks/ComplementaryUnbound_r5.10.1_EuphoriaPatches_1.11.3/shaders/lang/zh_CN.lang"
-hash = "71792d5f16a894e94a54207dfb3ac3e6d8c5ee61a1178789e7763c3478105134"
-
-[[files]]
-file = "shaderpacks/ComplementaryUnbound_r5.10.1_EuphoriaPatches_1.11.3/shaders/lang/zh_HK.lang"
-hash = "65542da4a25426adc475d1f9b5997218176dbea1b474cf0a3b0dae346fd4b25c"
 
 [[files]]
 file = "shaderpacks/ComplementaryUnbound_r5.10.1_EuphoriaPatches_1.11.3/shaders/lib/antialiasing/fxaa.glsl"
