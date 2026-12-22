@@ -1,0 +1,13 @@
+name = "Rider's Gear"
+filename = "RidersGear-3.0.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "14957e1fb46a5302c4901725f001f3be81bf5052"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10511523
+project-id = 1831595

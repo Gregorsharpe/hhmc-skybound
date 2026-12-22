@@ -1,0 +1,13 @@
+name = "Super Simple Racing Rings"
+filename = "ssrr-1.4.1-NeoForge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "72e7bdcc0d7373f75c40f86ea8c4f9070aca15da"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10051636
+project-id = 1760051

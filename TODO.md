@@ -4,12 +4,7 @@ computercraft / OC2 addons?
 hexcasting addons?!?
 grave mod?
 
-- Book of Dragons
-- Auroran's Dragonbond Util
-- Super Simple Racing Rings
-- Rider's Gear
 - Particle Core / Particle Rain
-- More Albinos [Book of Dragons]
 - Macaw's Suite
 - Yung's Suite
 - Immersive Gateways

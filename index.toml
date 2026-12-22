@@ -2843,6 +2843,11 @@ hash = "9412ae80a3b8633c4b8507402610c4d8ad3e27809a27a9a76263d16fa7347b2e"
 metafile = true
 
 [[files]]
+file = "mods/aurorans-dragonbond-util.pw.toml"
+hash = "7493f732b3daca2c6109739c4aa6efde3187ef60ea30d429eb4f4f2c2fe490cb"
+metafile = true
+
+[[files]]
 file = "mods/azimuth-api.pw.toml"
 hash = "b57781f292afbad67aa4dddaa6a13f170301a488bd9d3e93d82158381fe98349"
 metafile = true
@@ -2895,6 +2900,11 @@ metafile = true
 [[files]]
 file = "mods/boatload.pw.toml"
 hash = "8f8f2531a24dc97c79c1e13f500cb941d147fcc52cac7c58797627c4881ccc88"
+metafile = true
+
+[[files]]
+file = "mods/book-of-dragons.pw.toml"
+hash = "e5f5668791d341c1c8e70ae1089c07ab2c54d1c53046801d0c6e225f7d9da34d"
 metafile = true
 
 [[files]]
@@ -3498,6 +3508,11 @@ hash = "d9ed9ac8e0db9db29078dafa22bc2d86ac702f10863ae7cb1d5245111c5ea17b"
 metafile = true
 
 [[files]]
+file = "mods/fauna-engine.pw.toml"
+hash = "da8a6d955319b922a39c17ebd190679a76d1e12d068fb08eb6b35ddb1ad7a6c3"
+metafile = true
+
+[[files]]
 file = "mods/ferritecore.pw.toml"
 hash = "dff824171060c79b327a4880c2f0546c727a041a489ef3af643ec2dcd9cd0c48"
 metafile = true
@@ -3728,6 +3743,11 @@ hash = "fa50fe257fcd338c12dcfbc5bb145922dbad83b33677c4bb2cda9e4678f55008"
 metafile = true
 
 [[files]]
+file = "mods/more-albinos-book-of-dragons.pw.toml"
+hash = "f2c65888b0acb0ca288cd0ff2d37b3c20bf6f50e0a634c57e4abb174c4286938"
+metafile = true
+
+[[files]]
 file = "mods/mouse-tweaks.pw.toml"
 hash = "2bdee19bd39b4bd411d7c858a7978ca9d2bdda41c1cf15920ea6be0014663f79"
 metafile = true
@@ -3853,6 +3873,11 @@ hash = "aa83553db30adc47f86010f6443340251323a62ee3f9415a0c4332cb6d502419"
 metafile = true
 
 [[files]]
+file = "mods/riders-gear.pw.toml"
+hash = "1dd9502c9061c685882e8f759f4d078be9461a4aa1a19bd5b729c04e4e173e62"
+metafile = true
+
+[[files]]
 file = "mods/sable.pw.toml"
 hash = "f2c81cf494b7b6c1063563d7377224cf64b29e0b86bcf87bcf4da8eb79b9c800"
 metafile = true
@@ -3935,6 +3960,11 @@ metafile = true
 [[files]]
 file = "mods/strut-your-stuff.pw.toml"
 hash = "be50160d9d37a186eaf955f39f22a4e1a3d76fb4e61c63aaca25fd5ab2124f9e"
+metafile = true
+
+[[files]]
+file = "mods/super-simple-racing-rings.pw.toml"
+hash = "ec04e6f6e20f58ef07ad6ebf17112b3fdc4d49becdf930f856339e8025b46b83"
 metafile = true
 
 [[files]]

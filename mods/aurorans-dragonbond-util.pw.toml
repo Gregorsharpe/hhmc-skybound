@@ -1,0 +1,13 @@
+name = "Auroran's Dragonbond Util"
+filename = "dragonbond-1.21.1-1.3.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7fab4c158696fbffad0d972f06624621125aa9b8"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9840890
+project-id = 1793037

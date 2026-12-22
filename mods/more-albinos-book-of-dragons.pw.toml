@@ -1,0 +1,13 @@
+name = "More Albinos [Book of Dragons]"
+filename = "morealbinos-1.0.8.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "89bb9019dc5bf7d6c3159cccad4218305d73fc18"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9829806
+project-id = 1808889
