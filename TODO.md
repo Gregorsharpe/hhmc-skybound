@@ -4,8 +4,21 @@ computercraft / OC2 addons?
 hexcasting addons?!?
 grave mod?
 
-Find best modpack with book of dragons
-add book of dragons and any other mods that look like they'd make sense.
+- Book of Dragons
+- Auroran's Dragonbond Util
+- Super Simple Racing Rings
+- Rider's Gear
+- Particle Core / Particle Rain
+- More Albinos [Book of Dragons]
+- Macaw's Suite
+- Yung's Suite
+- Immersive Gateways
+- Immersive Armors
+- Diagonal Walls / Fences
+- Costal Waves
+- Better Zoom
+- Better Combat
+- Basic Weapons 
 
 
 Update game window name, icon, remove all of create branding where possible

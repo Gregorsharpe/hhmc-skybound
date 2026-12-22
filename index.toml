@@ -3563,8 +3563,9 @@ hash = "d573695d37296209dc06495d359c4b283ffa6640bcfe8aa9c9b59eb420891788"
 metafile = true
 
 [[files]]
-file = "mods/hexcasting.toml"
-hash = "7e4ac9ec661badef7bc6f4f1de237905ecaf1b9e946a2a2f2a18c296d6b6397a"
+file = "mods/hexcasting.pw.toml"
+hash = "29b24cb6ee95ac20f215a7df7170360e9efa8e49eb8dd3d54e51b86477173ddc"
+metafile = true
 
 [[files]]
 file = "mods/hypertubes.pw.toml"
@@ -3762,8 +3763,9 @@ hash = "3718e8a37d0dc2939cc350cce74bcb9c36b59f48baf4560e62804f7ca6478185"
 metafile = true
 
 [[files]]
-file = "mods/paucal.toml"
-hash = "a16e07fb6dbbca0be9b3ed3ca030ede23a6152d129862595b0e1e5b2ee5d449d"
+file = "mods/paucal.pw.toml"
+hash = "dee8831abc1974e20820de02dd66c2231cdcdeee89f9d2a07447870b9a3d7794"
+metafile = true
 
 [[files]]
 file = "mods/paxi-neoforge.pw.toml"
