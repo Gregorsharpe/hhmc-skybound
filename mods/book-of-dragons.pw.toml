@@ -3,11 +3,10 @@ filename = "bookofdragons-1.4.2-1.21.1.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "71a874cb55e5b2a9072e9e7639ad4ccb0e12a096"
-mode = "metadata:curseforge"
+url = "https://raw.githubusercontent.com/Gregorsharpe/hhmc-skybound/refs/heads/main/annoying-mods/bookofdragons-1.4.2-1.21.1.jar"
 
-[update]
-[update.curseforge]
-file-id = 9692290
-project-id = 1413424
+# A number of tools can generate the hash for you, including 7-zip and sha256sum
+# packwiz supports a number of hashes, including sha256, sha512, sha1 and md5
+hash-format = "sha256"
+hash = "68a1a46931ee2902ee9e1c7763ede6b4fe203343e3c2fcfb2b4a8fcadbb0ed82"
+

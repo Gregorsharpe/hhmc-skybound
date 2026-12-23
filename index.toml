@@ -2844,7 +2844,7 @@ metafile = true
 
 [[files]]
 file = "mods/aurorans-dragonbond-util.pw.toml"
-hash = "7493f732b3daca2c6109739c4aa6efde3187ef60ea30d429eb4f4f2c2fe490cb"
+hash = "f15110542d2526ffc40c9c2e49abcf28d75de06502c4e5ea99d3584d9c5315a0"
 metafile = true
 
 [[files]]
@@ -2904,7 +2904,7 @@ metafile = true
 
 [[files]]
 file = "mods/book-of-dragons.pw.toml"
-hash = "e5f5668791d341c1c8e70ae1089c07ab2c54d1c53046801d0c6e225f7d9da34d"
+hash = "151e8ccd2d64e1359c79eaf1af2ca63543a92e21f37ffce2fdd06e1f0803a47f"
 metafile = true
 
 [[files]]
@@ -3509,7 +3509,7 @@ metafile = true
 
 [[files]]
 file = "mods/fauna-engine.pw.toml"
-hash = "da8a6d955319b922a39c17ebd190679a76d1e12d068fb08eb6b35ddb1ad7a6c3"
+hash = "66be5244ad501dd5b8769373d92ccb97a1bf4812cca969b15b034e76485f775a"
 metafile = true
 
 [[files]]

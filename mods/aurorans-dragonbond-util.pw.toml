@@ -3,11 +3,10 @@ filename = "dragonbond-1.21.1-1.3.0.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "7fab4c158696fbffad0d972f06624621125aa9b8"
-mode = "metadata:curseforge"
+url = "https://raw.githubusercontent.com/Gregorsharpe/hhmc-skybound/refs/heads/main/annoying-mods/dragonbond-1.21.1-1.3.0.jar"
 
-[update]
-[update.curseforge]
-file-id = 9840890
-project-id = 1793037
+# A number of tools can generate the hash for you, including 7-zip and sha256sum
+# packwiz supports a number of hashes, including sha256, sha512, sha1 and md5
+hash-format = "sha256"
+hash = "98f72489101f32bd911be7ff1cdce7676e6ae730d42959a36eead2260ce35792"
+
