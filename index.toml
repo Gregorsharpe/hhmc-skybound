@@ -2933,8 +2933,23 @@ hash = "86cf2ae835b8f3d981af2e88a4d19fdc3dc4f5aa3904c6ba30e25d77d3e9fcbb"
 metafile = true
 
 [[files]]
+file = "mods/cc-hud-glasses.pw.toml"
+hash = "6e2883e690016f370c34822037a7595e2a2b2aba8665313bd6d5bf7a356c8db8"
+metafile = true
+
+[[files]]
+file = "mods/cc-sable.pw.toml"
+hash = "cab2f4eec6f00c9e173c6fb5749daa6cf5d5ea4b4cb94a7c17fa1810118d2e7e"
+metafile = true
+
+[[files]]
 file = "mods/cc-tweaked.pw.toml"
 hash = "0d081932211a5a6cf213470cad4fadbf99df33eaef2a87fd5d9a5868af88e612"
+metafile = true
+
+[[files]]
+file = "mods/cccbridge.pw.toml"
+hash = "80cb24212e7fc9e114950d741e39ebb19d03a6f932c7fb81432aa72cb1d1aa84"
 metafile = true
 
 [[files]]
@@ -3115,6 +3130,16 @@ metafile = true
 [[files]]
 file = "mods/create-cafe.pw.toml"
 hash = "dd621a9c036f46c5505bb4973ba146ffce576e4a465f755da63dc607f2dcb72a"
+metafile = true
+
+[[files]]
+file = "mods/create-cc-total-logistics.pw.toml"
+hash = "a83bcdd656df0543db6dad9398edde9e0c773c24497bc3de527f22696e49f259"
+metafile = true
+
+[[files]]
+file = "mods/create-ccbr.pw.toml"
+hash = "7bdf677b411967c13f09c97d50d75f4d3f3c5361e922d1be29125c0604215b55"
 metafile = true
 
 [[files]]

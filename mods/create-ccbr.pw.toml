@@ -1,0 +1,13 @@
+name = "Create: CC Better Recipes"
+filename = "ccbr-1.2.1-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/WZfuGM1m/versions/zRhaiENu/ccbr-1.2.1-neoforge-1.21.1.jar"
+hash-format = "sha1"
+hash = "cbc64baf934c03eefc120315b1aefecbe8c3c322"
+
+[update]
+[update.modrinth]
+mod-id = "WZfuGM1m"
+version = "zRhaiENu"

@@ -1,0 +1,13 @@
+name = "CC: HUD Glasses"
+filename = "hudglassescc-0.1.4-beta.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/HAKfjoUe/versions/BTQbUFYC/hudglassescc-0.1.4-beta.jar"
+hash-format = "sha1"
+hash = "853d469a6b81cd5787472101dc1be3d440113733"
+
+[update]
+[update.modrinth]
+mod-id = "HAKfjoUe"
+version = "BTQbUFYC"
