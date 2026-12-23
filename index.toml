@@ -2948,6 +2948,11 @@ hash = "2e6a2f8c477128a76ef059dfef7ca8a1befa2ae0ebe7ae2171e716f0c905cd00"
 metafile = true
 
 [[files]]
+file = "mods/coastal-waves.pw.toml"
+hash = "63b5fa8e96db156a0bd2b582fff3172fe5818832edee4cefb358f00a7635c206"
+metafile = true
+
+[[files]]
 file = "mods/coasters-engineered.pw.toml"
 hash = "2642b49eea88ae6bfb61e27fe6762082c2fac94819f5e1c05767d2622399dbfe"
 metafile = true

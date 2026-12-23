@@ -1,7 +1,6 @@
 computercraft / OC2 addons?
 hexcasting addons?!?
 
-- Diagonal Walls / Fences
 - Costal Waves
 - Better Zoom
 - Better Combat
