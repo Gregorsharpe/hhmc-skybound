@@ -1,7 +1,6 @@
 computercraft / OC2 addons?
 hexcasting addons?!?
 
-- Yung's Suite
 - Immersive Gateways
 - Immersive Armors
 - Diagonal Walls / Fences

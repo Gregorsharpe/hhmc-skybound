@@ -3613,6 +3613,16 @@ hash = "dbdd8400fee8583932579ff02990442a58a369ac1f0557e3c10262f6552b61be"
 metafile = true
 
 [[files]]
+file = "mods/immersive-armors.pw.toml"
+hash = "1eea99bb4b8fd83de689e8936110e415893d19bfa6bc5a42af64c170051e2e50"
+metafile = true
+
+[[files]]
+file = "mods/immersive-gateways.pw.toml"
+hash = "9cf06a2c4438e8051ad86855cb04c4987da82693c7a76f8cb0444d016b66f473"
+metafile = true
+
+[[files]]
 file = "mods/industrialized-architecture.pw.toml"
 hash = "b3c7885a644f6806a66fc6d346ac8c5caa63b94cb93444b9b2301aeefd138ce9"
 metafile = true
