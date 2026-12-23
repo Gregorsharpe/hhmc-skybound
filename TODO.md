@@ -1,8 +1,6 @@
 computercraft / OC2 addons?
 hexcasting addons?!?
 
-- Immersive Gateways
-- Immersive Armors
 - Diagonal Walls / Fences
 - Costal Waves
 - Better Zoom
