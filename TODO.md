@@ -1,7 +1,6 @@
 computercraft / OC2 addons?
 hexcasting addons?!?
 
-- Costal Waves
 - Better Zoom
 - Better Combat
 - Basic Weapons 

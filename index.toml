@@ -2868,13 +2868,28 @@ hash = "9aee12cd43dcf471f23d1dc7da556fbaadf3831fe6f699925a9d79915376b6a9"
 metafile = true
 
 [[files]]
+file = "mods/basicweapons.pw.toml"
+hash = "380c8d509721f5130e1f589bafc64fefe51beec2f246cafb9c759c2d1346184d"
+metafile = true
+
+[[files]]
 file = "mods/bellsandwhistles.pw.toml"
 hash = "84fd12a30b0fecc1df5c03b6ec1bcbd6263211e65e17f24075a54773af6bfaff"
 metafile = true
 
 [[files]]
+file = "mods/better-combat-by-daedelus.pw.toml"
+hash = "f75f946469a16f1640622c2bdecbd8a6dafa0876bf7f1000332abd1328e15ef5"
+metafile = true
+
+[[files]]
 file = "mods/better-compatibility-checker.pw.toml"
 hash = "55fe1f1a0b72abf4b697b3e0d8f5449e590bb519d26a29e6eeac049161003a34"
+metafile = true
+
+[[files]]
+file = "mods/better-zoom.pw.toml"
+hash = "ce964a3e2af980c35a6c3b0bbcbaa91a4dac639389286a100372d18b2eead1c9"
 metafile = true
 
 [[files]]
