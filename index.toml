@@ -3963,11 +3963,6 @@ hash = "be50160d9d37a186eaf955f39f22a4e1a3d76fb4e61c63aaca25fd5ab2124f9e"
 metafile = true
 
 [[files]]
-file = "mods/super-simple-racing-rings.pw.toml"
-hash = "ec04e6f6e20f58ef07ad6ebf17112b3fdc4d49becdf930f856339e8025b46b83"
-metafile = true
-
-[[files]]
 file = "mods/supplementaries.pw.toml"
 hash = "27de993750a4553ecc08b62f88f79ac476f11d934167ce74ca1201a0c87bbf23"
 metafile = true
